@@ -1,0 +1,4 @@
+name: SulfurIndustry
+version: '${project.version}'
+main: net.liziyu352.sulfurindustry.SulfurIndustry
+api-version: '1.19'
