@@ -1,0 +1,21 @@
+# SulfurIndustry 配置文件
+world:
+  gen-enabled: true          # 是否启用硫磺矿脉生成
+  chunk-chance: 0.30         # 每个新区块尝试生成硫磺矿脉的概率
+  veins-per-chunk: 2         # 每次尝试生成的矿脉数
+  vein-size: 6               # 每条矿脉的方块数上限
+  pool-chance: 0.30          # 硫磺池生成概率（在含硫磺矿脉的区块上）
+acid:
+  rain-threshold: 25         # 区块污染值达到该值后，下一场降雨变为酸雨
+  safe-zones: []             # 安全区列表，例: [{world: "world", cx: 0, cz: 0, radius: 5}]
+corrosion:
+  drop-lifetime-seconds: 30  # 掉落物在硫酸中消失所需时间
+  armor-dps: 2               # 站在硫酸中每秒扣的装备耐久
+combat:
+  acid-bottle-damage: 5      # 硫酸瓶伤害（半心=1）
+  h2s-bottle-damage: 6       # 氢硫酸瓶伤害
+  acid-fog-radius: 4         # 酸雾弹作用半径
+  acid-fog-duration-ticks: 100  # 酸雾持续 tick
+brewing:
+  h2s-cauldron-evaporate-seconds: 300  # 氢硫酸在炼药锅中挥发为水的时间
+  h2s-inventory-evaporate-seconds: 60  # 氢硫酸在背包中挥发为水瓶的时间

@@ -1,4 +1,18 @@
 name: SulfurIndustry
 version: '${project.version}'
 main: net.liziyu352.sulfurindustry.SulfurIndustry
-api-version: '1.19'
+api-version: '1.20'
+authors: [Liziyu352]
+description: 硫磺化工系统插件（硫磺洞穴/硫酸/镀金/酸雨）
+commands:
+  sulfur:
+    description: 硫磺化工主命令
+    usage: /sulfur <give|pollution|reload|help>
+    permission: sulfurindustry.use
+permissions:
+  sulfurindustry.use:
+    description: 使用硫磺化工命令
+    default: op
+  sulfurindustry.admin:
+    description: 管理命令（设置污染/重载配置）
+    default: op
